@@ -46,5 +46,5 @@ twitter-sentiment-analysis/
 ---
 
 ## Author
-Aditya Yadav
-[GitHub](https://github.com/Aditya-yadav007) | [LinkedIn](https://www.linkedin.com/in/aditya-yadav-aky/)
+   Aditya Yadav
+   [GitHub](https://github.com/Aditya-yadav007) | [LinkedIn](https://www.linkedin.com/in/aditya-yadav-aky/)
