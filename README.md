@@ -41,3 +41,10 @@ twitter-sentiment-analysis/
    pip install -r requirements.txt
 4. Run the app:
    streamlit run app.py
+## Live Demo of my app 
+   View the [App](https://aditya-yadav007-twitter-sentiment-analysis-app-hmewpp.streamlit.app)
+---
+
+## Author
+Aditya Yadav
+[GitHub](https://github.com/Aditya-yadav007) | [LinkedIn](https://www.linkedin.com/in/aditya-yadav-aky/)
