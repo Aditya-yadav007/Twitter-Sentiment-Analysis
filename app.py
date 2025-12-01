@@ -64,10 +64,8 @@ def analysis_page():
 
                 if prediction == 1:
                     st.success("😊 Positive Sentiment")
-                elif prediction == 0:
-                    st.info("😠 Negative Sentiment")
                 else:
-                    st.error("😐 Neutral Sentiment")
+                    st.error("😐 Negative Sentiment")
 
     # ----------------- BULK INPUT -----------------
     elif analysis_mode == "Bulk Analysis from CSV":
@@ -92,7 +90,8 @@ def analysis_page():
                 predictions = model.predict(tweet_vectors)
 
                 # Add results to DataFrame
-                sentiment_map = {1: 'Positive', 0: 'Neutral', -1: 'Negative'}
+                # sentiment_map = {1: 'Positive', 0: 'Neutral', -1: 'Negative'}
+                sentiment_map = {1: 'Positive', 0: 'Negative'}
                 df['Sentiment'] = predictions
                 df['Sentiment_Label'] = df['Sentiment'].map(sentiment_map)
 
